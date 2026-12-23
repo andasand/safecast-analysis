@@ -242,3 +242,7 @@ https://simplemap.safecast.org/?minLat=14.41367&minLon=78.21656&maxLat=14.43217&
 Measurements collected and uploaded by Anand Sandhinti.
 
 Data contributed to the Safecast open-data environmental monitoring network.
+
+## Capstone-style project documentation
+
+See the [capstone dossier](docs/capstone/README.md) for the project question, evidence, requirements, architecture diagram, ethical and sustainability considerations, illustrative code, evaluation plan and reflection. This is a documentation framework; it does not imply course approval or validated deployment.
